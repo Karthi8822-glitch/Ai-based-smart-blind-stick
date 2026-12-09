@@ -1,4 +1,4 @@
-# NOVOS AI — Smart Blind Stick
+# NEXUS AI — Smart Blind Stick
 
 > **Next-Generation Assistive Mobility System with Ultrasonic Sonar, Edge AI Computer Vision, and Haptic Feedback.**
 > Inspired by minimal editorial product aesthetics, generous whitespace, large architectural typography, and responsive real-time telemetry.
@@ -7,9 +7,9 @@
 
 ## 🌟 Project Overview
 
-**NOVOS AI** is an advanced assistive technology project designed to empower visually impaired travelers with proactive spatial perception. Traditional walking canes rely entirely on physical ground contact, making it impossible to detect head-height barriers, moving cyclists, or drops before direct collision. 
+**NEXUS AI** is an advanced assistive technology project designed to empower visually impaired travelers with proactive spatial perception. Traditional walking canes rely entirely on physical ground contact, making it impossible to detect head-height barriers, moving cyclists, or drops before direct collision. 
 
-NOVOS combines:
+NEXUS combines:
 - **HC-SR04 Dual Ultrasonic Sonar**: 40 kHz acoustic time-of-flight ranging with millimeter accuracy.
 - **ESP32-CAM Optical Neural Module**: Edge computer vision using quantized TensorFlow Lite models to identify people, vehicles, obstacles, and staircases.
 - **Precision ERM Haptic Motor**: Directional vibration pulses delivered directly into the ergonomic grip.
