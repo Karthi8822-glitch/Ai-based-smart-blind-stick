@@ -14,6 +14,8 @@ import { AboutSection } from './components/AboutSection';
 import { ContactSection } from './components/ContactSection';
 import { Footer } from './components/Footer';
 import { BackgroundCinematic } from './components/BackgroundCinematic';
+import { LoadingScreen } from './components/pwa/LoadingScreen';
+import { OfflineIndicator } from './components/pwa/OfflineIndicator';
 
 export function AppContent() {
   const [activeSection, setActiveSection] = useState<string>('home');
@@ -93,6 +95,12 @@ export function AppContent() {
 
       {/* Fixed Cinematic Animated Background (Video Loop + Scroll Frames) */}
       <BackgroundCinematic currentSection={activeSection} />
+
+      {/* Brand Splash / Initial Loading Screen */}
+      <LoadingScreen />
+
+      {/* Offline Status Alert Banner */}
+      <OfflineIndicator />
 
       {/* Navigation */}
       <Navbar onNavigate={scrollToSection} activeSection={activeSection} />

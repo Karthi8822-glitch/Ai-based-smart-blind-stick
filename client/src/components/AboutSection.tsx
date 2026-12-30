@@ -53,7 +53,7 @@ export const AboutSection: React.FC = () => {
           <div className="space-y-4 font-mono text-xs">
             <div className="flex justify-between py-2 border-b border-white/5">
               <span className="text-zinc-500">PROJECT TITLE</span>
-              <span className="text-white font-medium">AI Smart Blind Cane</span>
+              <span className="text-white font-medium">Nexus – Smart Blind Stick</span>
             </div>
             <div className="flex justify-between py-2 border-b border-white/5">
               <span className="text-zinc-500">DOMAIN</span>

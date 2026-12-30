@@ -1,4 +1,6 @@
 import React from 'react';
+import { MotionTestAnimation } from './ui/MotionTestAnimation';
+import { NexusLogo } from './ui/NexusLogo';
 import { ArrowUp } from 'lucide-react';
 
 export const Footer: React.FC = () => {
@@ -12,14 +14,25 @@ export const Footer: React.FC = () => {
         {/* Top Editorial Row */}
         <div className="flex flex-col md:flex-row items-start md:items-end justify-between gap-8 pb-16 border-b border-white/15">
           <div>
-            <span className="text-xs font-mono uppercase tracking-[0.25em] text-zinc-300 font-semibold block mb-3">
+            <span className="text-xs font-mono uppercase tracking-[0.25em] text-zinc-400 font-semibold block mb-5">
               COLLEGE CAPSTONE ENGINEERING PROJECT
             </span>
-            <h2 className="font-display font-medium text-3xl sm:text-5xl text-white tracking-tight uppercase">
-              AI SMART BLIND STICK
-            </h2>
-            <p className="text-zinc-200 text-sm sm:text-base mt-3 max-w-md font-sans leading-relaxed">
-              An assistive mobility system uniting dual-core microcontrollers, ultrasonic sonar, edge neural vision, and haptic feedback.
+            <div className="flex items-center gap-4 sm:gap-5">
+              <NexusLogo
+                size={56}
+                className="rounded-xl border-white/15 shrink-0"
+              />
+              <div className="flex flex-col justify-center gap-1.5">
+                <h2 className="font-display font-semibold text-3xl sm:text-5xl text-white tracking-[0.06em] uppercase leading-none">
+                  NEXUS
+                </h2>
+                <span className="text-xs sm:text-sm font-mono uppercase tracking-[0.2em] text-zinc-300 leading-none">
+                  Smart Blind Stick
+                </span>
+              </div>
+            </div>
+            <p className="text-zinc-300 text-sm sm:text-base mt-5 max-w-md font-sans leading-relaxed">
+              An AI-powered assistive mobility system uniting dual-core microcontrollers, ultrasonic sonar, edge neural vision, and haptic feedback.
             </p>
           </div>
 
@@ -73,11 +86,13 @@ export const Footer: React.FC = () => {
 
         {/* Bottom Credits */}
         <div className="pt-10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono">
-          <div className="text-zinc-200 font-medium">
-            © {new Date().getFullYear()} Nexus — Smart Blind Cane Research Platform.
+          <div className="flex items-center gap-2.5 text-zinc-200 font-medium">
+            <NexusLogo size={22} bordered={false} className="rounded-sm" />
+            <span>© {new Date().getFullYear()} Nexus – Smart Blind Stick.</span>
           </div>
-          <div className="flex items-center gap-1.5 text-zinc-300 font-medium">
+          <div className="flex items-center gap-3 text-zinc-300 font-medium">
             <span>Engineered with passion for universal accessibility</span>
+            <MotionTestAnimation />
           </div>
         </div>
       </div>
