@@ -1,372 +1,650 @@
-# NOVOS AI — Smart Blind Stick
+ <div align="center">
 
-> **Next-Generation Assistive Mobility System with Ultrasonic Sonar, Edge AI Computer Vision, and Haptic Feedback.**
-> Inspired by minimal editorial product aesthetics, generous whitespace, large architectural typography, and responsive real-time telemetry.
+# NEXUS AI — SMART BLIND STICK
+
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=25&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=850&lines=NEXUS+AI+-+Smart+Blind+Stick;Intelligence+Beyond+Vision;AI+Powered+Assistive+Navigation;Computer+Vision+%7C+IoT+%7C+Embedded+Systems;Technology+for+Accessibility" alt="Typing SVG" />
+
+<br/>
+
+![AI](https://img.shields.io/badge/Artificial_Intelligence-00D9FF?style=for-the-badge)
+![IoT](https://img.shields.io/badge/Internet_of_Things-FF6F00?style=for-the-badge)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+![Computer Vision](https://img.shields.io/badge/Computer_Vision-8A2BE2?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Prototype-success?style=for-the-badge)
+
+<br/>
+
+<img src="./1.jpg" width="90%" alt="Nexus AI Smart Blind Stick"/>
+
+<br/>
+
+### Intelligent Navigation. Enhanced Accessibility. Independent Mobility.
+
+[![Live Website](https://img.shields.io/badge/Live_Website-Visit_NEXUS_AI-black?style=for-the-badge&logo=vercel)](https://smart-blind-stick-nexus08.vercel.app/)
+
+</div>
 
 ---
 
-## 🌟 Project Overview
+## 📖 Project Overview
 
-**NOVOS AI** is an advanced assistive technology project designed to empower visually impaired travelers with proactive spatial perception. Traditional walking canes rely entirely on physical ground contact, making it impossible to detect head-height barriers, moving cyclists, or drops before direct collision. 
+**NEXUS AI** is an AI-powered smart blind stick designed to assist visually impaired individuals with obstacle detection, environmental awareness, emergency communication and independent navigation.
 
-NOVOS combines:
-- **HC-SR04 Dual Ultrasonic Sonar**: 40 kHz acoustic time-of-flight ranging with millimeter accuracy.
-- **ESP32-CAM Optical Neural Module**: Edge computer vision using quantized TensorFlow Lite models to identify people, vehicles, obstacles, and staircases.
-- **Precision ERM Haptic Motor**: Directional vibration pulses delivered directly into the ergonomic grip.
-- **Frequency-Modulated Acoustic Buzzer**: Variable duty-cycle tones that shift from 400 Hz blips to 2.4 kHz hazard warnings.
-- **NEO-6M Satellite Navigation GPS**: Continuous geofencing, route tracking, and caregiver emergency alerts.
-- **Full-Stack IoT Telemetry Platform**: Real-time REST API, WebSocket-ready architecture, and an editorial interactive web portal.
+The system combines Artificial Intelligence, Computer Vision, Internet of Things (IoT), Embedded Systems and Cloud Computing to provide an intelligent assistive navigation solution.
+
+Unlike conventional walking sticks, NEXUS AI uses multiple sensors, camera-based detection and real-time feedback to help users understand their surroundings.
+
+---
+
+## 🎯 Project Objectives
+
+- Improve accessibility for visually impaired individuals.
+- Detect nearby obstacles in real time.
+- Provide directional vibration and audio alerts.
+- Identify environmental hazards using computer vision.
+- Enable GPS-based emergency communication.
+- Provide a centralized monitoring dashboard.
+- Integrate embedded hardware with cloud technologies.
+- Develop an affordable assistive technology prototype.
+
+---
+
+## ✨ Key Features
+
+| Feature | Description |
+|---|---|
+| AI Object Detection | Identifies objects using computer vision |
+| Obstacle Detection | Detects nearby obstacles using ultrasonic sensors |
+| Directional Detection | Monitors left, front and right directions |
+| Haptic Feedback | Provides directional vibration alerts |
+| Audio Alerts | Warns users through buzzer feedback |
+| GPS Tracking | Supports location-based monitoring |
+| Emergency SOS | Supports emergency location communication |
+| ESP32-CAM | Captures environmental images |
+| Live Dashboard | Displays device and detection information |
+| Cloud Integration | Supports centralized data and image storage |
+| Hazard Detection | Designed to identify environmental hazards |
+| Responsive Interface | Supports mobile and desktop devices |
 
 ---
 
 ## 🛠️ Technology Stack
 
-### Frontend
-- **Framework**: [React 19](https://react.dev/) + [TypeScript](https://www.typescriptlang.org/)
-- **Bundler**: [Vite 8](https://vitejs.dev/)
-- **Styling**: [Tailwind CSS v3](https://tailwindcss.com/) + Custom Obsidian/Titanium Theme
-- **Motion & Transitions**: [Framer Motion](https://www.framer.com/motion/)
-- **Smooth Scrolling**: [Lenis](https://github.com/darkroomengineering/lenis)
-- **3D Visualization**: [Three.js](https://threejs.org/) Interactive Canvas with Custom Lighting & Sonar Shaders
-- **Audio Synthesizer**: Web Audio API (real-time distance-modulated sonar pings, hazard alarms, and haptic sub-bass rumble)
-- **Icons**: [Lucide React](https://lucide.dev/)
+<div align="center">
 
-### Backend
-- **Runtime**: [Node.js](https://nodejs.org/) (v18+)
-- **Server**: [Express.js](https://expressjs.com/) + [TypeScript](https://www.typescriptlang.org/)
-- **Database**: [MongoDB](https://www.mongodb.com/) via [Mongoose](https://mongoosejs.com/) (with an automated in-memory fallback layer for offline/demo reliability)
-- **Authentication**: JSON Web Tokens (JWT) + [bcryptjs](https://github.com/dcodeIO/bcrypt.js)
-- **Security**: CORS, parameter validation, environment isolation
+### Frontend Development
+
+<img src="https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind,vite,threejs&perline=8" />
+
+<br/>
+
+React • TypeScript • JavaScript • HTML • CSS  
+Tailwind CSS • Vite • Three.js • Framer Motion • Lenis
+
+### Backend Development
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,ts&perline=8" />
+
+<br/>
+
+Node.js • Express.js • TypeScript • REST API
+
+### Database & Cloud
+
+<img src="https://skillicons.dev/icons?i=supabase,postgres,mongodb,vercel&perline=8" />
+
+<br/>
+
+Supabase • PostgreSQL • MongoDB • Vercel
+
+### Artificial Intelligence & Embedded Systems
+
+<img src="https://skillicons.dev/icons?i=py,opencv,arduino,cpp,c&perline=8" />
+
+<br/>
+
+Python • OpenCV • YOLO • Roboflow  
+Arduino IDE • Embedded C • ESP32
+
+### Development Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,npm&perline=8" />
+
+</div>
 
 ---
 
-## 📁 Repository Structure
+## ⚙️ Hardware Components
 
-```text
-AI smart blind stick/
-├── client/                     # Vite + React + TypeScript Frontend
-│   ├── public/
-│   │   └── assets/             # Studio photography (1.jpg, 2.jpg, 3.jpg) and 40-frame sequence
-│   │       └── frames/         # 40-frame LiDAR pulse sequence (ezgif-frame-001.jpg to 040.jpg)
-│   ├── src/
-│   │   ├── components/
-│   │   │   ├── Navbar.tsx             # Sticky/compact navigation with audio & mode switches
-│   │   │   ├── Hero.tsx               # Full-screen editorial hero with 3 view modes
-│   │   │   ├── FrameScrollCanvas.tsx  # Interactive 40-frame canvas scrubber
-│   │   │   ├── Stick3DViewer.tsx      # Three.js 3D cane model with sonar pulse
-│   │   │   ├── StorySection.tsx       # Large editorial statement & 3.jpg photo
-│   │   │   ├── ProblemSection.tsx     # The Challenge (Obstacles, Distance, Feedback)
-│   │   │   ├── TechnologySection.tsx  # 6 Subsystems & macro 2.jpg photo
-│   │   │   ├── HowItWorks.tsx         # 5-step animated sequence (01 to 05)
-│   │   │   ├── AIVisionSection.tsx    # Roboflow pedestrian-viewer/4 Instance Segmentation HUD, Polygon Masks & Live Webcam
-│   │   │   ├── HardwareSection.tsx    # Pinouts, circuits, and full hardware specs
-│   │   │   ├── LiveDashboard.tsx      # Real-time telemetry, Sonar Radar, GPS map
-│   │   │   ├── AboutSection.tsx       # Research mission & engineering details
-│   │   │   ├── ContactSection.tsx     # Interactive inquiry & schematics request
-│   │   │   ├── Footer.tsx             # Architecture tags & academic credits
-│   │   │   └── ui/                    # Reusable Button, Cards, SectionTitle, Reveals
-│   │   ├── context/
-│   │   │   └── StickDataContext.tsx  # Live telemetry state & alert dispatcher
-│   │   ├── services/
-│   │   │   └── api.ts                 # Full REST API client with fallback simulation
-│   │   ├── utils/
-│   │   │   └── soundSynth.ts          # Web Audio API sonar & buzzer synthesizer
-│   │   ├── App.tsx
-│   │   └── index.css
-│   ├── index.html
-│   ├── tailwind.config.js
-│   └── package.json
-│
-├── server/                     # Express + TypeScript REST API Backend
-│   ├── src/
-│   │   ├── config/
-│   │   │   └── db.ts                  # Resilient MongoDB connection manager
-│   │   ├── controllers/               # Auth, Device, Sensors, Obstacles, Location, Alerts, Dashboard
-│   │   ├── middleware/                # JWT authMiddleware and errorHandler
-│   │   ├── models/                    # User, Device, SensorData, Obstacle, Location, Alert, AIDetection
-│   │   ├── routes/                    # Modular Express routes
-│   │   ├── services/
-│   │   │   └── dataService.ts         # Hybrid Mongoose & in-memory data store
-│   │   └── index.ts                   # Express server entry point
-│   ├── .env.example
-│   ├── tsconfig.json
-│   └── package.json
-│
-├── 1.jpg                       # Studio pedestal photograph
-├── 2.jpg                       # Macro optical lens & circuit photography
-├── 3.jpg                       # Urban contextual field-test photography
-├── frames/                     # Source 40-frame sequence images
-├── package.json                # Root monorepo script coordinator
-└── README.md                   # Complete documentation
+| Component | Quantity | Purpose |
+|---|---:|---|
+| ESP32 DevKit V1 | 1 | Main microcontroller |
+| ESP32-CAM | 1 | Environmental image capture |
+| HC-SR04 Ultrasonic Sensor | 3 | Directional obstacle detection |
+| SSD1306 OLED Display | 1 | Device status and distance display |
+| Vibration Motor | 2 | Directional haptic feedback |
+| Buzzer | 1 | Audio warning |
+| NEO-6M GPS Module | 1 | Location tracking |
+| SIM800L GSM Module | 1 | Emergency SMS communication |
+| Push Button | 1 | SOS activation |
+| Motor Driver Components | As required | Safe motor control |
+| Power Supply | 1 | System power |
+| Walking Stick Frame | 1 | Physical structure |
+
+---
+
+## 🏗️ System Architecture
+
+```mermaid
+flowchart TD
+    A[Environment] --> B[Ultrasonic Sensors]
+    A --> C[ESP32-CAM]
+
+    B --> D[ESP32 Microcontroller]
+
+    D --> E[Vibration Motors]
+    D --> F[Buzzer]
+    D --> G[OLED Display]
+
+    C --> H[Backend REST API]
+    H --> I[AI Detection Engine]
+
+    I --> J[YOLO / Roboflow]
+    J --> K[Detection Results]
+
+    K --> L[Supabase Database]
+    C --> M[Cloud Image Storage]
+
+    L --> N[Web Dashboard]
+    M --> N
+
+    O[SOS Button] --> D
+    P[GPS Module] --> D
+    D --> Q[GSM Module]
+    Q --> R[Emergency Contact]
 ```
 
 ---
 
-## ⚡ Quick Start
+## 🔄 Working Principle
 
-### 1. Prerequisites
-- **Node.js**: `v18.0.0` or higher (`node -v`)
-- **npm**: `v9.0.0` or higher (`npm -v`)
-- **MongoDB** *(Optional)*: If running locally or via MongoDB Atlas; the server will automatically fallback to an in-memory resilient data layer if MongoDB is not active!
+### 1. Environmental Monitoring
 
-### 2. Install Dependencies
-Run the install command from the root directory:
+Three ultrasonic sensors monitor obstacles in the left, front and right directions.
+
+### 2. Obstacle Detection
+
+The ESP32 processes sensor measurements and determines whether an obstacle is within the configured detection range.
+
+### 3. User Feedback
+
+Vibration motors and the buzzer provide directional warnings to the user.
+
+### 4. Image Acquisition
+
+The ESP32-CAM captures images of the surrounding environment.
+
+### 5. Artificial Intelligence
+
+Captured images are processed using the AI detection pipeline to identify supported objects and environmental hazards.
+
+### 6. Cloud Communication
+
+Detection results and captured images can be transferred to the backend and cloud storage.
+
+### 7. Emergency Assistance
+
+The GPS and GSM modules support emergency communication with location information.
+
+### 8. Dashboard Monitoring
+
+The web application provides a centralized interface for viewing device information and detection results.
+
+---
+
+## 🧠 Artificial Intelligence
+
+NEXUS AI integrates computer vision to improve environmental awareness.
+
+### AI Technologies
+
+- YOLO-based object detection
+- Roboflow inference
+- Computer vision
+- Instance segmentation
+- Image preprocessing
+- Real-time image analysis
+- Confidence-based detection
+
+### Detection Applications
+
+The system is designed to support detection of:
+
+- Pedestrians
+- Vehicles
+- Road obstacles
+- Potholes
+- Staircases
+- Road crossings
+- Environmental hazards
+
+Detection accuracy depends on the trained model, lighting conditions, camera position and available network connectivity.
+
+---
+
+## 📸 Project Gallery
+
+<div align="center">
+
+<table>
+<tr>
+<td width="50%">
+<img src="./1.jpg" width="100%" alt="Smart Blind Stick"/>
+<h4>Smart Blind Stick</h4>
+</td>
+<td width="50%">
+<img src="./2.jpg" width="100%" alt="Hardware Prototype"/>
+<h4>Hardware Prototype</h4>
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+<img src="./3.jpg" width="65%" alt="Nexus AI Prototype"/>
+<h4>NEXUS AI Prototype</h4>
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+## 🚦 Real-World Application Scenarios
+
+<div align="center">
+
+<table>
+<tr>
+<td width="33%">
+<img src="./detecting-pothole.jpg" width="100%" alt="Pothole Detection"/>
+<h4>Pothole Detection</h4>
+</td>
+<td width="33%">
+<img src="./road-crossing.jpg" width="100%" alt="Road Crossing"/>
+<h4>Road Crossing Assistance</h4>
+</td>
+<td width="33%">
+<img src="./walking-on-stairs.jpg" width="100%" alt="Staircase Detection"/>
+<h4>Staircase Assistance</h4>
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+## 🎥 Project Demonstration
+
+<div align="center">
+
+[![Watch Demo](https://img.shields.io/badge/Watch_Project_Demonstration-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](./stick-video.mp4)
+
+</div>
+
+The demonstration video showcases the smart blind stick prototype and its intended assistive navigation capabilities.
+
+---
+
+## 🌐 Web Dashboard
+
+The NEXUS AI web application provides a modern interface for monitoring the smart blind stick.
+
+### Dashboard Capabilities
+
+- Device monitoring
+- AI detection results
+- Environmental image visualization
+- Detection history
+- Cloud-connected architecture
+- Responsive user interface
+- Device status information
+- Centralized data management
+
+### Live Application
+
+https://smart-blind-stick-nexus08.vercel.app/
+
+---
+
+## ☁️ Cloud Architecture
+
+```mermaid
+flowchart LR
+    A[ESP32-CAM] --> B[Express Backend]
+    B --> C[AI Inference]
+    C --> B
+    B --> D[Supabase Database]
+    B --> E[Private Image Storage]
+    B --> F[MongoDB Fallback]
+    D --> G[React Dashboard]
+    E --> G
+    G --> H[Mobile / Desktop]
+```
+
+### Cloud Responsibilities
+
+| Technology | Responsibility |
+|---|---|
+| Supabase | Database and cloud storage |
+| PostgreSQL | Structured data management |
+| MongoDB | Alternative data persistence |
+| Express.js | Backend API and communication |
+| Roboflow | AI inference |
+| Vercel | Web application deployment |
+
+---
+
+## 📂 Project Structure
+
+```text
+Ai-based-smart-blind-stick/
+│
+├── client/
+│   ├── src/
+│   ├── public/
+│   └── package.json
+│
+├── server/
+│
+├── scripts/
+│   ├── esp32_cam_nexus_ai.ino
+│   └── run-inference.js
+│
+├── supabase/
+│
+├── frames/
+│
+├── 1.jpg
+├── 2.jpg
+├── 3.jpg
+├── detecting-pothole.jpg
+├── road-crossing.jpg
+├── walking-on-stairs.jpg
+├── stick-video.mp4
+│
+├── .gitignore
+├── package.json
+├── package-lock.json
+├── vercel.json
+└── README.md
+```
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+Make sure the following tools are installed:
+
+- Node.js
+- npm
+- Git
+- Arduino IDE
+- ESP32 board support
+- Supabase account
+- Roboflow account
+
+Python may also be required for local AI inference.
+
+### Step 1 — Clone the Repository
+
+```bash
+git clone https://github.com/Karthi8822-glitch/Ai-based-smart-blind-stick.git
+```
+
+### Step 2 — Open the Project
+
+```bash
+cd Ai-based-smart-blind-stick
+```
+
+### Step 3 — Install Dependencies
+
+```bash
+npm install
+```
+
 ```bash
 npm run install:all
 ```
-*(Or install in both folders: `cd client && npm install && cd ../server && npm install`)*
 
----
+### Step 4 — Configure Environment Variables
 
-## 🚀 Running the Application
+Create the required `.env` files according to the backend and frontend configuration.
 
-### Option A: Run Both Frontend & Backend Concurrently (Recommended)
-From the project root:
+Example configuration:
+
+```env
+PORT=5001
+
+SUPABASE_URL=your_supabase_project_url
+SUPABASE_ANON_KEY=your_supabase_anon_key
+SUPABASE_SERVICE_ROLE_KEY=your_service_role_key
+
+MONGODB_URI=your_mongodb_connection_string
+
+ROBOFLOW_API_KEY=your_roboflow_api_key
+
+JWT_SECRET=your_secure_jwt_secret
+DEVICE_SECRET=your_secure_device_secret
+```
+
+These are example variable names. Verify the exact names required by the application source code.
+
+Never commit actual API keys, database credentials or authentication secrets to GitHub.
+
+### Step 5 — Start Development Server
+
 ```bash
 npm run dev
 ```
-- **Frontend URL**: `http://localhost:5173`
-- **Backend API URL**: `http://localhost:5001`
 
-### Option B: Run Individually
-In one terminal (Backend):
-```bash
-cd server
-npm run dev
-```
+### Step 6 — Open the Application
 
-In a second terminal (Frontend):
-```bash
-cd client
-npm run dev
-```
-
----
-
-## 📡 REST API Documentation
-
-Base URL: `http://localhost:5001/api`
-
-| Method | Endpoint | Description | Auth Required |
-|---|---|---|---|
-| `POST` | `/api/auth/register` | Register new caregiver or researcher | No |
-| `POST` | `/api/auth/login` | Authenticate and obtain JWT token | No |
-| `GET` | `/api/device/status?deviceId=SBS-001` | Retrieve device online state & battery | No |
-| `POST` | `/api/device/register` | Register new Smart Blind Stick hardware | No |
-| `GET` | `/api/sensors/latest?deviceId=SBS-001` | Fetch latest real-time sensor reading | No |
-| `POST` | `/api/sensors/data` | Ingest sensor telemetry from ESP32 | No |
-| `GET` | `/api/obstacles?deviceId=SBS-001` | Retrieve detected obstacles feed | No |
-| `POST` | `/api/obstacles` | Log an AI-detected obstacle | No |
-| `GET` | `/api/location/latest?deviceId=SBS-001` | Get current GPS satellite coordinates | No |
-| `POST` | `/api/vision/infer` | Run Roboflow `pedestrian-viewer/4` instance segmentation | No |
-| `GET` | `/api/vision/samples` | List available pedestrian & walkway scenarios | No |
-| `GET` | `/api/vision/status` | Check Roboflow model status & configuration | No |
-| `POST` | `/api/location` | Update stick geolocation coordinates | No |
-| `GET` | `/api/alerts?deviceId=SBS-001` | Fetch warning & incident alerts | No |
-| `POST` | `/api/alerts` | Queue a buzzer / vibration alert | No |
-| `GET` | `/api/dashboard?deviceId=SBS-001` | Unified telemetry summary payload | No |
-
-### Sample Telemetry Ingestion Payload (`POST /api/sensors/data`)
-```json
-{
-  "deviceId": "SBS-001",
-  "distance": 1.8,
-  "object": "person",
-  "confidence": 0.97,
-  "latitude": 11.0168,
-  "longitude": 76.9558,
-  "battery": 82,
-  "alert": "vibration"
-}
-```
-
----
-
-## 👁️ Roboflow AI Model Integration: `pedestrian-viewer/4`
-
-The project integrates the Roboflow **`pedestrian-viewer/4`** Instance Segmentation model hosted on Roboflow Serverless Cloud API.
-
-### Features
-- **Instance Segmentation**: Outputs precise polygon coordinates (`points: [{x, y}]`) marking exact walkway margins (`sidewalk`), borders (`verge`), obstacles, and pedestrians.
-- **Secure Key Management**: API key is loaded securely from the backend environment variable `ROBOFLOW_API_KEY` in `server/.env` and never exposed to the client or version control.
-- **Header Authentication**: Requests are authenticated via `Authorization: Bearer <KEY>` header (compatible with inference v1.5.0+).
-- **Spatial Telemetry & Obstacle Sync**: Predictions are analyzed for distance and danger status, automatically triggering audio sonar pings, text-to-speech guidance, and synchronizing with the Smart Blind Stick's live obstacle feed.
-
-### 1. Run Inference via CLI
-Run the model on any local image or remote URL using the built-in runner:
-
-```bash
-# Run on default sample (3.jpg)
-npm run inference
-
-# Or specify any local file or URL:
-node scripts/run-inference.js 3.jpg
-node scripts/run-inference.js 1.jpg
-node scripts/run-inference.js https://images.unsplash.com/photo-1519741497674-611481863552?w=800
-```
-
-### 2. Run Inference via Website
-Navigate to the **Edge Neural Perception** section (`#ai-vision`) on `http://localhost:5173`:
-1. **Select Scenarios**: Click between presets like **Sidewalk Traversal (3.jpg)**, **Road Crossing (1.jpg)**, **Urban Margin (2.jpg)**, or **Verge Margin (Frame 001)**.
-2. **Upload Custom Photos**: Click **Upload Photo** to test your own street or corridor images.
-3. **Live Camera Mode**: Activate your webcam to stream real-time video, snap frames, or enable continuous auto-scanning.
-4. **Interactive HUD**: View the glowing SVG segmentation polygon masks, bounding boxes, range estimation, and auditory sonar pings.
-5. **Inspect Raw JSON**: Click **Inspect Raw Roboflow JSON** to open the developer telemetry drawer with complete API payload and copy-to-clipboard functionality.
-
----
-
-## 🔌 Hardware Circuit & Wiring Architecture
+Frontend:
 
 ```text
-                  +-----------------------------------+
-                  |        ESP32 DUAL-CORE BRAIN      |
-                  |             (240 MHz)             |
-                  +-----------------------------------+
-                     |         |         |         |
-          GPIO 5 (TRIG)   GPIO 19    GPIO 21    UART2 (16/17)
-          GPIO 18 (ECHO)  (PWM)      (PWM/NPN)   (TX/RX)
-                     |         |         |         |
-                     v         v         v         v
-                +---------+ +-------+ +-------+ +-----------+
-                | HC-SR04 | | PIEZO | | HAPTIC| | ESP32-CAM |
-                |  SONAR  | | BUZZER| | MOTOR | | AI VISION |
-                +---------+ +-------+ +-------+ +-----------+
+http://localhost:5173
 ```
 
-1. **HC-SR04 Ultrasonic Sonar**:
-   - `TRIG` -> `ESP32 GPIO 5`
-   - `ECHO` -> `ESP32 GPIO 18` *(via 1kΩ/2kΩ voltage divider to step 5V down to 3.3V)*
-   - `VCC` -> `5V Rail`
-   - `GND` -> `Common GND`
+Backend:
 
-2. **Piezo Buzzer**:
-   - Positive -> `ESP32 GPIO 19` *(with 100Ω current limiting resistor)*
-   - Negative -> `Common GND`
-
-3. **Vibration Motor**:
-   - Positive -> `3.3V Rail`
-   - Negative -> Collector of `2N2222 NPN Transistor`
-   - Base of 2N2222 -> `ESP32 GPIO 21` *(via 1kΩ base resistor)*
-   - Emitter -> `Common GND`
-   - Flyback Diode: `1N4001` across motor terminals
-
-4. **ESP32-CAM (AI Vision)**:
-   - `TX` -> `ESP32 GPIO 16 (RX2)`
-   - `RX` -> `ESP32 GPIO 17 (TX2)`
-   - `VCC` -> `5V Regulated Rail`
-   - `GND` -> `Common GND`
-
-5. **NEO-6M GPS Module**:
-   - `TX` -> `ESP32 GPIO 4`
-   - `RX` -> `ESP32 GPIO 2`
-   - `VCC` -> `3.3V Rail`
-   - `GND` -> `Common GND`
-
----
-
-## 📷 AI Camera Integration & ESP32-CAM Architecture
-
-The Nexus AI Smart Blind Stick integrates an **AI-Thinker ESP32-CAM (OV2640 2MP sensor)** running custom firmware (`scripts/esp32_cam_nexus_ai.ino`) that captures JPEG frames and transmits them securely to the Nexus backend for computer vision inference.
-
-```mermaid
-graph LR
-    CAM[ESP32-CAM OV2640] -- "HTTP POST /api/vision/capture (JPEG)" --> SVR[Nexus Node.js API]
-    SVR -- "1. Validate Magic Bytes & Size" --> VAL[Image Validator]
-    SVR -- "2. Multi-tier Inference" --> INF[Inference Engine]
-    INF -- "Tier 1: Local YOLO" --> YOLO[Ultralytics Python .pt/.onnx]
-    INF -- "Tier 2: Roboflow Cloud" --> RF[Roboflow Serverless API]
-    SVR -- "3. Store Private Frame" --> STG[(Supabase Storage: nexus-camera-frames)]
-    SVR -- "4. Record Detection" --> DB[(Supabase DB: ai_detections)]
-    SVR -- "5. Update Camera Online" --> LVE[(Supabase DB: live_sensor_data)]
-    DB -- "Realtime Broadcast" --> DASH[Nexus Web Dashboard]
-```
-
-### Key Security & Robustness Features
-1. **Device Authentication**: Enforces `x-device-id` and `x-device-key` headers matching `DEVICE_INGEST_KEY`.
-2. **Strict Validation**: Inspects file magic bytes (JPEG `0xFF 0xD8 0xFF`, PNG `0x89 0x50 0x4E 0x47`, WebP `RIFF...WEBP`) and checks dimensions (64x64 to 4096x4096) with a strict 5MB upload limit.
-3. **Inference Timeouts**: 15-second AbortController timeout prevents slow models from hanging hardware connections.
-4. **Private Storage Retention**: Uploads raw frames to the private Supabase bucket `nexus-camera-frames`, issuing temporary signed URLs (3600s) for viewing in the dashboard.
-5. **No Fabricated Detections**: Status is marked `online` only when an authenticated frame was received in the last 30 seconds (`isCameraVerifiedOnline`). Unverified states show as `STANDBY / OFFLINE`.
-
----
-
-## ⚙️ Environment Variables
-
-### Server (`server/.env`)
-```ini
-PORT=5001
-NODE_ENV=development
-MONGODB_URI=mongodb://localhost:27017/smart-blind-stick
-JWT_SECRET=novos_ai_smart_blind_stick_secure_key_2026_jwt_token
-JWT_EXPIRES_IN=7d
-CORS_ORIGIN=*
-DEFAULT_DEVICE_ID=nexus-01
-DEVICE_INGEST_KEY=nexus-sbs-device-credential-token
-
-# Roboflow Computer Vision
-ROBOFLOW_API_KEY=zMRTKGJi7FR4h3ibIC08
-ROBOFLOW_MODEL_ID=pedestrian-viewer/4
-
-# Supabase Cloud Database & Storage
-SUPABASE_URL=https://fddbbkssiforahktwcnp.supabase.co
-SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...
-```
-
-### Client (`client/.env`)
-```ini
-VITE_API_URL=http://localhost:5001/api
-VITE_SERVER_URL=http://localhost:5001
-VITE_SUPABASE_URL=https://fddbbkssiforahktwcnp.supabase.co
-VITE_SUPABASE_PUBLISHABLE_KEY=sb_publishable_eCu2svQDFV71vi4D4QBuDg_PVDf-wPT
+```text
+http://localhost:5001
 ```
 
 ---
 
-## 🚀 End-to-End Testing
+## 📦 Available Commands
 
-### 1. Test Ingestion via cURL
+| Command | Description |
+|---|---|
+| `npm install` | Install root dependencies |
+| `npm run install:all` | Install application dependencies |
+| `npm run dev` | Start development environment |
+| `npm run build` | Build frontend application |
+| `npm run build:client` | Build frontend |
+| `npm run build:server` | Build backend |
+| `npm run inference` | Run inference script |
+| `npm run client:preview` | Preview frontend build |
+| `npm run server` | Run backend |
+
+---
+
+## 🔌 ESP32-CAM Setup
+
+1. Install Arduino IDE.
+2. Install ESP32 board support.
+3. Connect the ESP32-CAM using a compatible programmer.
+4. Open the firmware file:
+
+```text
+scripts/esp32_cam_nexus_ai.ino
+```
+
+5. Configure Wi-Fi credentials.
+6. Configure the backend API address.
+7. Configure device authentication credentials.
+8. Select the correct ESP32-CAM board.
+9. Compile and upload the firmware.
+10. Open Serial Monitor to verify communication.
+
+---
+
+## 🔐 Security
+
+The application architecture supports security mechanisms such as:
+
+- JWT-based authentication
+- Device authentication
+- Private cloud image storage
+- Environment-based configuration
+- Protected backend communication
+- Database access control
+
+### Recommended Security Practices
+
+- Never expose private API keys.
+- Keep service role credentials on the backend.
+- Use HTTPS for production communication.
+- Enable appropriate Supabase Row Level Security policies.
+- Validate incoming device requests.
+- Rotate exposed authentication credentials.
+- Restrict unauthorized access to captured images.
+- Keep sensitive configuration files in `.gitignore`.
+
+---
+
+## 📱 Responsive Design
+
+The web application is designed to support multiple screen sizes.
+
+| Platform | Support |
+|---|---|
+| Desktop | Supported |
+| Laptop | Supported |
+| Tablet | Responsive layout |
+| Mobile | Responsive layout |
+
+---
+
+## 💡 Advantages
+
+- Contactless obstacle detection
+- Directional vibration feedback
+- AI-assisted environmental awareness
+- Emergency communication support
+- Cloud-connected monitoring
+- Modular hardware architecture
+- Expandable software architecture
+- Accessibility-focused design
+- Potential for affordable implementation
+
+---
+
+## 🚧 Future Enhancements
+
+- [ ] Advanced offline AI inference
+- [ ] Voice-based navigation
+- [ ] Mobile application integration
+- [ ] Improved GPS tracking
+- [ ] Fall detection
+- [ ] Automatic emergency alerts
+- [ ] Battery health monitoring
+- [ ] Multilingual voice assistance
+- [ ] Advanced pothole detection
+- [ ] Traffic signal recognition
+- [ ] Improved waterproof enclosure
+- [ ] Energy-efficient hardware optimization
+- [ ] Real-time route guidance
+- [ ] Caregiver monitoring application
+- [ ] Improved edge AI processing
+
+---
+
+## 🌍 Sustainable Development Goals
+
+The project aligns with the following United Nations Sustainable Development Goals.
+
+| SDG | Objective |
+|---|---|
+| SDG 3 | Good Health and Well-Being |
+| SDG 9 | Industry, Innovation and Infrastructure |
+| SDG 10 | Reduced Inequalities |
+| SDG 11 | Sustainable Cities and Communities |
+
+NEXUS AI aims to contribute to inclusive technology, accessibility and assistive innovation.
+
+---
+
+## ⚠️ Disclaimer
+
+NEXUS AI is an experimental assistive technology prototype developed for educational, research and innovation purposes.
+
+It is not a certified medical or safety device and should not replace conventional mobility aids, professional mobility training or established road safety practices.
+
+AI predictions, sensor readings and emergency communication may be affected by environmental conditions, hardware limitations and network availability.
+
+---
+
+## 🤝 Contributing
+
+Contributions, suggestions and feature improvements are welcome.
+
+1. Fork the repository.
+2. Create a new feature branch.
+3. Implement your changes.
+4. Commit your changes.
+5. Push to your branch.
+6. Open a pull request.
+
 ```bash
-# Capture and analyze local frame 3.jpg
-curl -X POST \
-  -H "x-device-id: nexus-01" \
-  -H "x-device-key: nexus-sbs-device-credential-token" \
-  -H "Content-Type: image/jpeg" \
-  --data-binary @3.jpg \
-  http://localhost:5001/api/vision/capture
+git checkout -b feature/new-feature
 ```
 
-### 2. Verify Database Ingestion
 ```bash
-# Retrieve latest verified AI detection and signed frame URL
-curl "http://localhost:5001/api/vision/latest?deviceId=nexus-01"
-```
-
-### 3. ESP32-CAM Firmware Upload
-1. Open `scripts/esp32_cam_nexus_ai.ino` in the Arduino IDE.
-2. Select Board: `AI Thinker ESP32-CAM` (Tools -> Board -> ESP32 Arduino -> AI Thinker ESP32-CAM).
-3. Set your WiFi credentials (`WIFI_SSID` & `WIFI_PASSWORD`) and backend IP (`SERVER_HOST`).
-4. Connect GPIO 0 to GND, press Reset to enter flash mode, and upload.
-5. Disconnect GPIO 0 from GND and press Reset to boot into continuous AI vision capture loop.
-
----
-
-## 📦 Production Build & Deployment
-
-To generate optimized production bundles:
-```bash
-# Build both client and server
-npm run build
-
-# Preview client build locally
-npm run client:preview
-
-# Start production backend server
-npm run server
+git add .
+git commit -m "Add new feature"
+git push origin feature/new-feature
 ```
 
 ---
 
-## 🎓 Academic Capstone Credits
-- **Project**: AI Smart Blind Stick (NOVOS)
-- **Domain**: Assistive Robotics & Edge Artificial Intelligence
-- **Year**: Class of 2026
+## ⭐ Support the Project
+
+If you find this project useful:
+
+- Star this repository.
+- Fork the repository.
+- Report issues.
+- Suggest new features.
+- Contribute improvements.
+- Share the project.
+
+---
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&lines=Technology+Without+Barriers;Innovation+For+Accessibility;Intelligence+Beyond+Vision;NEXUS+AI" alt="Animated Footer"/>
+
+### NEXUS AI
+
+**Artificial Intelligence • IoT • Computer Vision • Accessibility**
+
+*Building technology for a more inclusive future.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:00D9FF&height=120&section=footer"/>
+
+</div>
