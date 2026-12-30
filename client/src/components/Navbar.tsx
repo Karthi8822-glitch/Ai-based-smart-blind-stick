@@ -52,7 +52,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onNavigate, activeSection }) => 
           onClick={() => handleLinkClick('home')}
           className="flex items-center gap-3 text-left group"
         >
-          <div className="w-2 h-2 rounded-full bg-white transition-transform group-hover:scale-125" />
+          <img src="/nexus-logo.svg" alt="" className="w-10 h-10 rounded-md object-contain shrink-0" />
           <div className="flex flex-col">
             <span className="font-display font-medium text-sm sm:text-base tracking-[0.18em] text-white uppercase">
               Nexus
