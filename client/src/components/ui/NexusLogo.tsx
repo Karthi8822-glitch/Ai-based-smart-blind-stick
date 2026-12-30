@@ -1,7 +1,7 @@
 import React from 'react';
 
 interface NexusLogoProps {
-  /** Pixel width & height (square aspect ratio preserved). */
+  /** Fixed pixel width & height (square aspect ratio preserved). Omit when supplying responsive width/height classes in className. */
   size?: number;
   className?: string;
   alt?: string;
@@ -11,25 +11,31 @@ interface NexusLogoProps {
   priority?: boolean;
 }
 
+const LOGO_SRC = '/icons/nexus-logo.png?v=3';
+
 export const NexusLogo: React.FC<NexusLogoProps> = ({
-  size = 32,
+  size,
   className = '',
   alt = 'Nexus Smart Blind Stick logo',
   bordered = true,
   priority = false,
 }) => {
+  const inlineStyle =
+    typeof size === 'number' ? { width: size, height: size } : undefined;
+  const dimensionAttr = typeof size === 'number' ? size : 48;
+
   return (
     <span
-      className={`inline-flex items-center justify-center shrink-0 aspect-square bg-black overflow-hidden rounded-md select-none ${
+      className={`inline-flex items-center justify-center shrink-0 flex-none aspect-square bg-black overflow-hidden rounded-md select-none ${
         bordered ? 'border border-white/15' : ''
       } ${className}`}
-      style={{ width: size, height: size }}
+      style={inlineStyle}
     >
       <img
-        src="/icons/nexus-logo.png"
+        src={LOGO_SRC}
         alt={alt}
-        width={size}
-        height={size}
+        width={dimensionAttr}
+        height={dimensionAttr}
         loading={priority ? 'eager' : 'lazy'}
         decoding="async"
         draggable={false}

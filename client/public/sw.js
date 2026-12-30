@@ -8,17 +8,18 @@
  */
 
 const CACHE_PREFIX = 'nexus-pwa-';
+const LEGACY_CACHE_PREFIXES = ['nexus-pwa-', 'nexus-'];
 const CACHE_VERSION = '__NEXUS_CACHE_VERSION__';
 const CACHE_NAME = `${CACHE_PREFIX}${CACHE_VERSION}`;
 
 const APP_SHELL_ASSETS = [
   '/offline.html',
-  '/manifest.webmanifest',
-  '/favicon.ico',
-  '/icons/nexus-logo.png',
-  '/icons/icon-192x192.png',
-  '/icons/icon-512x512.png',
-  '/icons/apple-touch-icon.png',
+  '/manifest.webmanifest?v=3',
+  '/favicon.ico?v=3',
+  '/icons/nexus-logo.png?v=3',
+  '/icons/icon-192x192.png?v=3',
+  '/icons/icon-512x512.png?v=3',
+  '/icons/apple-touch-icon.png?v=3',
 ];
 
 const NEVER_CACHE_PATH_PATTERNS = [
@@ -55,7 +56,11 @@ self.addEventListener('activate', (event) => {
       .then((keys) =>
         Promise.all(
           keys
-            .filter((key) => key.startsWith(CACHE_PREFIX) && key !== CACHE_NAME)
+            .filter(
+              (key) =>
+                LEGACY_CACHE_PREFIXES.some((prefix) => key.startsWith(prefix)) &&
+                key !== CACHE_NAME
+            )
             .map((key) => caches.delete(key))
         )
       )
@@ -119,12 +124,18 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // 2. Manifest & offline page: network-first with cache fallback
-  if (url.pathname === '/manifest.webmanifest' || url.pathname === '/offline.html') {
+  // 2. Manifest, offline page, favicon & brand icons: network-first with cache fallback
+  // Ensures updated logos and manifests are always served immediately after deployment.
+  if (
+    url.pathname === '/manifest.webmanifest' ||
+    url.pathname === '/offline.html' ||
+    url.pathname === '/favicon.ico' ||
+    url.pathname.startsWith('/icons/')
+  ) {
     event.respondWith(
-      fetch(request)
+      fetch(request, { cache: 'no-cache' })
         .then((response) => {
-          if (response && response.ok && response.status === 200) {
+          if (response && response.ok && response.status === 200 && response.type === 'basic') {
             const copy = response.clone();
             caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
           }

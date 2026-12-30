@@ -48,19 +48,18 @@ export const Navbar: React.FC<NavbarProps> = ({ onNavigate, activeSection }) => 
           : 'py-6 md:py-8 bg-transparent'
       }`}
     >
-      <div className="max-w-[1440px] mx-auto px-5 sm:px-8 flex items-center justify-between gap-4">
+      <div className="max-w-[1440px] mx-auto px-4 sm:px-8 flex items-center justify-between gap-2.5 sm:gap-4">
         {/* Official Brand Logo & Name */}
         <button
           onClick={() => handleLinkClick('home')}
-          className="flex items-center gap-3 text-left group shrink-0"
+          className="flex items-center gap-2.5 sm:gap-3 text-left group shrink-0 min-w-0"
           aria-label="Nexus – Smart Blind Stick — go to overview"
         >
           <NexusLogo
-            size={36}
             priority
-            className="rounded-lg border-white/15 shadow-sm transition-transform duration-200 group-hover:scale-105"
+            className="w-9 h-9 md:w-10 md:h-10 lg:w-11 lg:h-11 rounded-lg border-white/15 shadow-sm transition-transform duration-200 group-hover:scale-105"
           />
-          <div className="flex flex-col justify-center gap-1">
+          <div className="flex flex-col justify-center gap-1 min-w-0">
             <span className="font-display font-semibold text-sm sm:text-base tracking-[0.2em] text-white uppercase leading-none whitespace-nowrap">
               Nexus
             </span>
@@ -151,9 +150,9 @@ export const Navbar: React.FC<NavbarProps> = ({ onNavigate, activeSection }) => 
       {mobileMenuOpen && (
         <div className="min-[1360px]:hidden bg-[#07080a]/98 backdrop-blur-2xl border-b border-white/10 px-6 py-5 mt-3 flex flex-col gap-4 max-h-[calc(100vh-5rem)] overflow-y-auto">
           <div className="flex items-center justify-between pb-3 border-b border-white/10">
-            <div className="flex items-center gap-2.5">
-              <NexusLogo size={24} priority className="rounded-md border-white/15" />
-              <span className="text-[10px] font-mono tracking-[0.2em] text-zinc-300 uppercase">
+            <div className="flex items-center gap-2.5 shrink-0">
+              <NexusLogo size={32} priority className="rounded-md border-white/15" />
+              <span className="text-[10px] font-mono tracking-[0.2em] text-zinc-300 uppercase whitespace-nowrap">
                 Navigation
               </span>
             </div>
