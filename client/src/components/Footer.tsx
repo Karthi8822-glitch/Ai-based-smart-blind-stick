@@ -15,6 +15,7 @@ export const Footer: React.FC = () => {
             <span className="text-xs font-mono uppercase tracking-[0.25em] text-zinc-300 font-semibold block mb-3">
               COLLEGE CAPSTONE ENGINEERING PROJECT
             </span>
+            <img src="/nexus-logo.svg" alt="Nexus" className="w-16 h-16 rounded-md mb-3" />
             <h2 className="font-display font-medium text-3xl sm:text-5xl text-white tracking-tight uppercase">
               AI SMART BLIND STICK
             </h2>
